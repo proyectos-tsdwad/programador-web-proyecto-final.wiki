@@ -21,7 +21,7 @@ Se desarrollará un sitio de comercio electrónico (e-commerce) con la idea de r
 
 El sistema deberá guardar la información en una base de datos para futuras consultas.
 
-El modelo de datos mínimo requerido que deben llevar a cabo es el siguiente: Usuarios, Roles, Categorías de Productos/Servicios (tangibles e Intangibles), puede tener datos de ciudades, provincias, paises (optativos). 
+El modelo de datos mínimo requerido es el siguiente: Usuarios, Roles, Categorías de Productos/Servicios (tangibles e Intangibles), puede tener datos de ciudades, provincias, paises (optativos). 
 - Diseñar la lógica y las soluciones para que todas las acciones solicitadas en una
 página web sean ejecutadas de manera correcta.
 - Conocer y aplicar criterios de seguridad y prevención de vulnerabilidades en el
