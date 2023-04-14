@@ -4,6 +4,8 @@
 Bienvenidos, esta wiki contiene información de la evolución del desarrollo del proyecto integrador del Módulo Programador Web de la Tecnicatura en Desarrollo Web y Aplicaciones Digitales, ISPC 2023. 
 
 En esta wiki documentaremos el proceso de creación de una aplicación/sitio Web completa (SPA con Angular, consumo de API y POO con Django-Python) y reflejaremos la realidad de los desafíos técnicos para el puesto de desarrollador FullStack. 
+
+Se trabajara sobre el proyecto en el que se han aplicado todos los contenidos dados en el módulo de la cursada previa (HTML5, CSS3, BOOTSTRAP, JAVASCRIPT) para extraer recursos necesarios y asi continuar desde ese punto con las nuevas solicitudes.
  
 
 **Objetivos**
