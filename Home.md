@@ -5,7 +5,9 @@ Bienvenidos, esta wiki contiene información de la evolución del desarrollo del
 
 En esta wiki documentaremos el proceso de creación de una aplicación/sitio Web completa (SPA con Angular, consumo de API y POO con Django-Python) y reflejaremos la realidad de los desafíos técnicos para el puesto de desarrollador FullStack. 
 
-Se trabajará sobre el proyecto en el que se han aplicado todos los contenidos dados en el módulo de la cursada previa (HTML5, CSS3, BOOTSTRAP, JAVASCRIPT) para extraer recursos necesarios y asi continuar desde ese punto con las nuevas solicitudes.
+Se trabajará sobre el proyecto en el que se han aplicado todos los contenidos dados en el módulo Full Stack de la cursada previa (HTML5, CSS3, BOOTSTRAP, JAVASCRIPT) para extraer recursos necesarios y asi continuar desde ese punto con las nuevas solicitudes.
+ 
+- [Link al proyecto Integrador del módulo Full Stack de la cursada previa](https://github.com/proyectos-tsdwad/integrador-modulo-fullstack)
  
 
 **Objetivos**
