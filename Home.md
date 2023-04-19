@@ -11,7 +11,7 @@ Se trabajará sobre el proyecto en el que se han aplicado todos los contenidos d
 - [Link al proyecto Integrador del módulo Full Stack de la cursada previa](https://github.com/proyectos-tsdwad/integrador-modulo-fullstack)
  
 
-**Objetivos**
+## Objetivos
 
 - Interpretar especificaciones de diseño y la documentación técnica funcional de
 productos web.
@@ -21,7 +21,7 @@ de los mismos.
 - Desarrollar aplicaciones o sistemas web en el marco del paradigma orientado a
 objetos.
 
-**Idea de Negocio / Requerimientos**
+## Idea de Negocio / Requerimientos
 
 Se desarrollará un sitio de comercio electrónico (e-commerce) con la idea de realizar compras y ventas de los productos, servicios y/o suscripciones que se ofrezcan. El e-commerce puede ser de un rubro específico o de varios rubros, por ejemplo, bicicletería, farmacia o supermercado, como también puede ser del tipo Mercado Libre o Amazon que son polirubro.
 
