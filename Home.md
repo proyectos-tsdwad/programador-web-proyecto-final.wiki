@@ -8,6 +8,7 @@ Nuestro proyecto se trata de una **librería** que tiene una **tienda online** d
 - [Tablero del proyecto-US](https://github.com/orgs/proyectos-tsdwad/projects/7)
 - [Repositorio proyecto actual](https://github.com/proyectos-tsdwad/programador-web-proyecto-final)
 - [Prototipo en Figma (en construcción)](https://www.figma.com/file/AkOD1vuaVk4IBh6NEYdsod/Biblioteca?node-id=0%3A1&t=XVOgsP96lHVXqN5h-1)
+- [Sprint 0 (Reuniones)](https://github.com/proyectos-tsdwad/programador-web-proyecto-final/wiki/Sprint-0)
  
 
 
