@@ -9,3 +9,12 @@ Se acordó entre todos avanzar con el **proyecto "Librería"** del cual particip
 Acordamos realizar un documento compartido en el que todos podamos comenzar a escribir Historias de usuario para luego poder plasmarla en el tablero Kanban que creamos en GitHub (dentro del proyecto), se pacta un *nuevo día de reunión* donde se pueda avanzar con lo último mencionado. 
 
 > Extra: Definimos la manera en la que vamos a trabajar en Git. 
+
+### Refinamiento/ daily 🗣️
+_18/04/2024_
+
+El equipo se reune para dialogar sobre los **avances realizados** por cada uno en el sprint, se hace un repaso de las **historias de usuario y tareas** creadas por cada uno y se habla sobre su alcance y prioridades. Además se cargan las US en el tablero con la **nomenclatura correspondiente**. 
+
+Charlamos sobre los **requerimientos** del proyecto y comenzamos a completar la ieee-830 junto al documento modelo.
+
+Otro tema de la reunión fue el manejo de las versiones que vamos a manejar en el equipo y el uso de git. 
