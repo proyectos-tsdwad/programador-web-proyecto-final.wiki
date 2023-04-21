@@ -17,6 +17,7 @@ Nuestro proyecto se trata de una **librería** que tiene una **tienda online** d
 
 - [Link al proyecto Integrador del módulo Full Stack de la cursada previa](https://github.com/proyectos-tsdwad/integrador-modulo-fullstack)
 - [iiee-830 (Año 2022)](https://docs.google.com/document/d/1fwJS4MUseE1DuyxYaMtFyCeIPW2REsR9/edit?usp=sharing&ouid=105204071652858328976&rtpof=true&sd=true)
+- [Analisis del proyecto Año 2022](https://github.com/proyectos-tsdwad/programador-web-proyecto-final/wiki/Analisis-proyecto-anterior)
 
 
 
