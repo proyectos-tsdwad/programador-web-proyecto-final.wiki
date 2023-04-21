@@ -17,4 +17,4 @@ El equipo se reune para dialogar sobre los **avances realizados** por cada uno e
 
 Charlamos sobre los **requerimientos** del proyecto y comenzamos a completar la ieee-830 junto al documento modelo.
 
-Otro tema de la reunión fue el manejo de las versiones que vamos a manejar en el equipo y el uso de git. 
+Otro tema de la reunión fue el **manejo de las versiones** que vamos a manejar en el equipo y el **uso de git**. 
