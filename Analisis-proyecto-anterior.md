@@ -23,18 +23,23 @@ El frontend se desarrolló con HTML, CSS y JavaScript  y se hosteo en Github pag
 Características desarrolladas:
 
 
-- Signup, Login:y Formulario de contacto
-Para las secciones se realizaron formularios con sus respectivas validaciones realizando el control mediante javascript y css. Los errores son mostrados mediante mensajes insertados de acuerdo al input ingresado. 
+- Signup, Login y Formulario de contacto
+
+   Para las secciones se realizaron formularios con sus respectivas validaciones realizando el control mediante javascript y css. Los errores son mostrados mediante mensajes insertados de acuerdo al input ingresado. 
 En el login  los datos ingresados son almacenados para ser utilizados en el localstorage y localsesion.
 
 
-- Dashboard administrador: 
-Se desarrolló el dashboard del administrador en el cual se pueden ver los libros registrados y sus movimientos recientes, administrar el stock de libros. También se puede ver los usuarios registrados y sus actividades recientes.
+- Dashboard administrador 
 
-- Catálogo de libros:
-Se desarrolló la sección donde podemos visualizar todos los libros disponibles en la biblioteca, a su vez podemos seleccionarlos filtrando mediante diferentes géneros. 
-Libros
-Para cada libro se desarrolló su respectiva vista, la cual tiene una página donde se muestran los detalles del mismo, la opción de reserva  y una sección de libros recomendados.
+   Se desarrolló el dashboard del administrador en el cual se pueden ver los libros registrados y sus movimientos recientes, administrar el stock de libros. También se puede ver los usuarios registrados y sus actividades recientes.
+
+- Catálogo de libros
+
+   Se desarrolló la sección donde podemos visualizar todos los libros disponibles en la biblioteca, a su vez podemos seleccionarlos filtrando mediante diferentes géneros. 
+
+- Libros
+
+  Para cada libro se desarrolló su respectiva vista, la cual tiene una página donde se muestran los detalles del mismo, la opción de reserva  y una sección de libros recomendados.
 
 
 ### BACKEND
