@@ -3,8 +3,8 @@
 En este documento se presenta el análisis del proyecto integrador del módulo Full Stack, año 2022, desarrollado por el Grupo 16. La propuesta presentada consistió en un sitio web de una biblioteca pública donde se puede consultar el catálogo de libros disponibles, filtrar mediante diferentes opciones (nombre, autor, género, etc) y también la posibilidad en el caso de que seas socio, de reservar un ejemplar para luego poder retirarlo del lugar por un tiempo determinado. Existirá una sección de tienda donde la biblioteca comercializa productos seleccionados. La página contará con login de parte del usuario y de parte del administrador.
 
 Funcionalidad por roles:
-Administrador: Puede administrar el stock de los productos disponibles tanto para alquiler como para venta (consultar, agregar, editar, eliminar), puede consultar la información de los usuarios registrados, el estado de su suscripción y su historial de préstamos/venta como así también establecer las condiciones que tienen que cumplir los usuarios para poder realizar préstamos o compras.
-Usuario: Puede consultar el catálogo mediante diferentes filtros, puede gestionar su suscripción a la biblioteca, alquilar y comprar productos y además ver su historial de préstamos/compra.
+- Administrador: Puede administrar el stock de los productos disponibles tanto para alquiler como para venta (consultar, agregar, editar, eliminar), puede consultar la información de los usuarios registrados, el estado de su suscripción y su historial de préstamos/venta como así también establecer las condiciones que tienen que cumplir los usuarios para poder realizar préstamos o compras.
+- Usuario: Puede consultar el catálogo mediante diferentes filtros, puede gestionar su suscripción a la biblioteca, alquilar y comprar productos y además ver su historial de préstamos/compra.
 Para el desarrollo del proyecto se han aplicado las siguientes tecnologías: HTML, CSS, BOOTSTRAP, JAVASCRIPT, Python, MySQL, Git, Github.. 
 
 Se escogió Scrum  como marco de gestión del proyecto, las prácticas de programación y las técnicas de desarrollo de software. Esta metodología encaja en la clasificación de metodologías ágiles.
