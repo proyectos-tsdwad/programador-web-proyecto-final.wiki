@@ -18,3 +18,9 @@ El equipo se reune para dialogar sobre los **avances realizados** por cada uno e
 Charlamos sobre los **requerimientos** del proyecto y comenzamos a completar la ieee-830 junto al documento modelo.
 
 Otro tema de la reunión fue el **manejo de las versiones** que vamos a manejar en el equipo y el **uso de git**. 
+
+### Sprint review/ Reunion técnica ✍🏻
+_21/04/2024_
+
+Se realiza una revisión de lo trabajado durante el Sprint 0, se verifican todos los documentos junto al equipo y se evalua el incremento generado para tener una visión más clara del lugar donde nos encontramos.
+Tiene lugar tambien una reunion donde se hace una demo sobre la manera en la que vamos a trabajar con Git (rama master, dev y ramas de tareas) y se comienza a armar la estructura del proyecto.  
