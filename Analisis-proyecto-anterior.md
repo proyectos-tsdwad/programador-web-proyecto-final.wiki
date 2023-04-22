@@ -50,7 +50,7 @@ Se hizo uso del sistema de gestión de bases de datos relacional MysQL y se desa
 - Se logró diseñar el modelo de datos conceptual (DER): entidad, atributos y cardinalidad.
 - Se diseñó el modelo de datos lógico (Modelo Relacional) a partir del DER.
 - Se diseñó el diagrama de clases: Relaciones.
-- Se creó script de las base de datos.
+- Se creó script de la base de datos.
 - Se creó el CRUD en SQL: select - insert - update - delete - JOIN
 - Se crearon clases con Python.
 - Se crearon casos de uso para cada modularización.
