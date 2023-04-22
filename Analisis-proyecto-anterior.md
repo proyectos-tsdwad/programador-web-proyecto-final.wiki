@@ -43,7 +43,7 @@ En el login  los datos ingresados son almacenados para ser utilizados en el loca
 
 
 ### BACKEND
-Se hizo uso del sistema de gestión de bases de datos relacional MysQL y se desarrolló en el marco del patrón MVC (Modelo-Vista-Controlador).
+Se hizo uso del sistema de gestión de bases de datos relacional MysQL junto con Python en el marco del patrón MVC (Modelo-Vista-Controlador).
 
 **MODELO DE BASE DE DATOS**
 
