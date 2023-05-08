@@ -7,7 +7,7 @@ Nuestro proyecto se trata de una **librería** que tiene una **tienda online** d
 - [ieee-830 (Año 2023)](https://docs.google.com/document/d/1_FyeVGTjj-QhdJbOuusvddbxPd4_YLsk/edit?usp=sharing&ouid=105204071652858328976&rtpof=true&sd=true)
 - [Tablero del proyecto-Backlog](https://github.com/orgs/proyectos-tsdwad/projects/7)
 - [Repositorio proyecto actual](https://github.com/proyectos-tsdwad/programador-web-proyecto-final)
-- [Prototipo en Figma (en construcción)](https://www.figma.com/file/AkOD1vuaVk4IBh6NEYdsod/Biblioteca?node-id=0%3A1&t=XVOgsP96lHVXqN5h-1)
+- [Prototipo en Figma](https://www.figma.com/file/AkOD1vuaVk4IBh6NEYdsod/Biblioteca?node-id=0%3A1&t=XVOgsP96lHVXqN5h-1)
 - [Sprint 0 (Reuniones)](https://github.com/proyectos-tsdwad/programador-web-proyecto-final/wiki/Sprint-0)
 - [Sprint 1 (Reuniones)](https://github.com/proyectos-tsdwad/programador-web-proyecto-final/wiki/Sprint-1)
 
