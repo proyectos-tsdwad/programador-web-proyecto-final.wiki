@@ -10,3 +10,10 @@ _09/05/2023_
 _11/05/2023_
    + Durante esta reunión, el equipo se reunió para compartir las tareas que cada miembro está realizando y discutir cualquier bloqueo o impedimento que estén experimentando. Cada miembro tuvo la oportunidad de compartir brevemente las tareas en las que están trabajando actualmente, lo que permitió a todos tener una visión general de los avances y la distribución del trabajo.
    + Al finalizar la reunión se dedicó un tiempo para abordar cualquier bloqueo o impedimento que los miembros del equipo comentaron y resolver dudas que teniamos en general. 
+
+### Refinamiento ✍🏻
+***
+_16/05/2023_
+
+Llevamos a cabo una reunión especializada de refinamiento de historias de usuario y definición de tareas backend. Durante esta reunión, nos enfocamos en detallar las historias de usuario existentes, identificar las tareas necesarias para implementar el backend del proyecto, y acordar la estimación y asignación de estas tareas entre los miembros del equipo de desarrollo.
+El principal objetivo de esta reunión fue asegurarnos de que teníamos una comprensión clara y compartida de las historias de usuario y las funcionalidades requeridas en el backend del proyecto. 
