@@ -7,5 +7,7 @@ Queremos informar que los compañeros que serán mencionados a continuación ya 
 - Romina Belen Alfaro | Usuario git: @Alfaroromina
 - Carla Julieta Oviedo | Usuario git: @JulietaOviedo
 
+**A partir del sprint 2**
+- Jesica Analia Aramayo | Usuario git: @Jesica-A
 
 
