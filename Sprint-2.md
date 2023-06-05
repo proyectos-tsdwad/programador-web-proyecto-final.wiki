@@ -28,3 +28,24 @@ _21/05/2023_
 - Se realizaron dos reuniones durante éste día con el objetivo de aclarar dudas entre compañeros sobre los servicios que debían realizar llamadas http.
 
 _En todas las reuniones técnicas se realiza pair-programming_
+
+### Sprint Review 👁️
+***
+
+_21/05/2023_
+- Se llevó a cabo la ceremonia Sprint review donde se realizó una revisión del incremento logrado durante el sprint. Se discutieron los aspectos que fueron exitosos y los bloqueantes que se presentaron durante el mismo.
+
+### Retrospectiva 🏋🏻‍♂️
+***
+
+_21/05/2023_
+
+A continuación encontrarán el link del tablero [Link del tablero](https://www.figma.com/file/xrXt220sFxNvAT1ieIWKkE/Retrospectivas?type=whiteboard&node-id=0%3A1&t=F2FbOERme9Sec16C-1) 
+
+Durante esta reunión, se discutieron los aspectos que funcionaron bien y aquellos que podríamos mejorar, y se estableció un plan de acción para impulsar el crecimiento y el rendimiento del equipo.
+
+En cuanto a lo que funcionó bien, los participantes destacaron la buena disponibilidad de los integrantes para despejar dudas. Este factor facilitó la comunicación y permitió un flujo constante de conocimientos entre los miembros del equipo. Además, se reconocieron las historias de usuario como un elemento adecuado y efectivo que nos permitió avanzar con los objetivos del proyecto. La buena organización, tanto en el planning como en la retrospectiva, también fue valorada como un aspecto positivo. Por último, se destacó la predisposición de los compañeros para ayudarse mutuamente, lo que fortaleció la colaboración y el trabajo en equipo.
+
+En cuanto a las áreas de mejora identificadas, se mencionó la velocidad de desarrollo como un aspecto que se podría mejorar. Se acordó que se debe buscar maneras de aumentar la eficiencia y la productividad sin comprometer la calidad del trabajo. Además, se hizo hincapié en la importancia de coordinar la implementación de las tareas de manera más efectiva, asegurándose de que todos los miembros del equipo estén en sintonía y trabajando hacia un objetivo común. También se hizo mención de la necesidad de respetar las estimaciones pactadas en las historias de usuario, para evitar desviaciones en los plazos y garantizar una planificación realista.
+
+Como parte del plan de acción acordado, todos los miembros del equipo se comprometieron a mejorar su desempeño individual y colectivo.
