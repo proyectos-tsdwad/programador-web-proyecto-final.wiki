@@ -10,6 +10,7 @@ Nuestro proyecto se trata de una **librería** que tiene una **tienda online** d
 - [Prototipo en Figma](https://www.figma.com/file/AkOD1vuaVk4IBh6NEYdsod/Biblioteca?node-id=0%3A1&t=XVOgsP96lHVXqN5h-1)
 - [Sprint 0 (Reuniones)](https://github.com/proyectos-tsdwad/programador-web-proyecto-final/wiki/Sprint-0)
 - [Sprint 1 (Reuniones)](https://github.com/proyectos-tsdwad/programador-web-proyecto-final/wiki/Sprint-1)
+- [Sprint 2 (Reuniones)](https://github.com/proyectos-tsdwad/programador-web-proyecto-final/wiki/Sprint-2)
 
  
 
