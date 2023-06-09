@@ -14,7 +14,8 @@ Nuestro proyecto se trata de una **librería** que tiene una **tienda online** d
 - [Sprint 3 (Reuniones)](https://github.com/proyectos-tsdwad/programador-web-proyecto-final/wiki/Sprint-3)
 
  
-
+## Demo Sprint 3
+- [Link al video de la demo del Sprint 3](https://drive.google.com/file/d/1uwoEBN-aw-MUkK_JwC7iRfh8eMI62oT-/view)
 
 
 ## Proyecto anterior (cursada 2022) 📚
