@@ -15,7 +15,7 @@ Nuestro proyecto se trata de una **librería** que tiene una **tienda online** d
 - [Sprint 4 (Reuniones)](https://github.com/proyectos-tsdwad/programador-web-proyecto-final/wiki/Sprint-4)
 
  
-## Demo
+## Demo 📹
 
 ### Sprint 3
 
